@@ -1,0 +1,1259 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="theme-color" content="#0b1120" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="CMM English" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>CMM English Trainer — Авиационная электроника</title>
+  <link rel="icon" type="image/png" href="data:image/png;base64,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" />
+  <link rel="apple-touch-icon" href="data:image/png;base64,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" />
+  <link rel="manifest" href="data:application/manifest+json;base64,eyJuYW1lIjogIkNNTSBFbmdsaXNoIFRyYWluZXIiLCAic2hvcnRfbmFtZSI6ICJDTU0gRW5nbGlzaCIsICJkZXNjcmlwdGlvbiI6ICLQotGA0LXQvdCw0LbRkdGAINGC0LXRhdC90LjRh9C10YHQutC+0LPQviDQsNC90LPQu9C40LnRgdC60L7Qs9C+INC4INC/0YDQvtGG0LXQtNGD0YAgQ01NIChBVEEgaVNwZWMgMjIwMCkg0LTQu9GPINGA0LDQtNC40L7RgtC10YXQvdC40LrQvtCyINC4INC40L3QttC10L3QtdGA0L7QsiDQsNCy0LjQvtC90LjQutC4IiwgInN0YXJ0X3VybCI6ICIuLyIsICJkaXNwbGF5IjogInN0YW5kYWxvbmUiLCAib3JpZW50YXRpb24iOiAicG9ydHJhaXQiLCAiYmFja2dyb3VuZF9jb2xvciI6ICIjMGIxMTIwIiwgInRoZW1lX2NvbG9yIjogIiMwYjExMjAiLCAiaWNvbnMiOiBbeyJzcmMiOiAiZGF0YTppbWFnZS9wbmc7YmFzZTY0LGlWQk9SdzBLR2dvQUFBQU5TVWhFVWdBQUFNQUFBQURBQ0FZQUFBQlMzR3dIQUFBWTlVbEVRVlI0bk8yZGUzd1U1Ym5IZjd1YlRUYWJaRGYzaElUN1BaRTdLQ0FneWgyNWxYQVJJa1dnYXExaTdXbVIxcDU2aXJiVnRyWTlwMGh0dlNDS05JTElWUkFSK0NCQ0ZTU2tRQlZFQ1BlUWtBdGtrMDJ5eVdaM3p4OGgyWjNkbVoyWjNabmQyY3p6L1h6NGtKbDU1NTFuM24xK00rOXRubGRqenNoMVFVYk15VW13M0xwTitWUCtpc3hmSzF2T0JCRUJrQUFJVlVNQ0lGUU5DWUJRTlNRQVF0V1FBQWhWUXdJZ1ZBMEpnRkExSkFCQzFaQUFDRlZEQWlCVVRWUzREZkJIVGtHUm9IUlpNdHRCK1FlWC85bjhJVEpiRURpS0VvQlFoeWNpQysvZlZVbUNDTHNBeU9uVmgrZHZIbTR4aEUwQTVQZ0U0UGFEY0FraDVBSWd4eWZZQ0pjUVFpb0FzYzR2cERBaS9ZTU1OZVF2NW5mUEtTZ0txUWhDSWdDaEJSRHUraUFoRDk2L0s1OC9oUEp0SVBzNFFOYWFBN3hwenVZUEllZFhFVUovNzFCVWwyVjlBL0RkQURtOXVtbjkvZjM1U2RhYUE3REk2Q2V5dlFIODNSUTk4UWxQK1B4QnpqZUJMQUxnYzM2Q1lDTWNJcEJjQU9UOFJEQ0VXZ1NhemptakpJc0x4TlhndmJGOHZGU1hJRlJFS1B4SkkxVmdMQzUxM2xnK1B1ejkwSlIvNU9iUDVWZFMxU1pvT2pTaGFpUVJnTndxSmRRTFYzVkhxdlpBME9NQTVQeUVFRksyRHZQWlY1VlhLT2pjcy9sRFdQMU1pbWtUc2xTQnlQa0pUOWljMzk5K051VHlxYUFFUURNN0NUNzRuRnlNQ05nSTFnY2xmd1BRMDU5b1JhaHpDMDBuaDI4RkxBQjYraFArRVB0a0QrWk5FSXd2U2pvWlR1MVAvNXlDb21PQm5CZnVqOWJseUw4Y2p3K1g0MXBjRGVKQW9YRUFpUWpVK1lud0VwQUEyQlNvNXFjL09YOW9ZZk8xUU44SzlBWUlFbkwreUNic1lWRWlHVGJuUDVzL1JGVGROOUxuNnZqTFgwekRWdWlnbU5UUUd5QkFwSEQrOW81UXB3Nlg4d01CQ0lEcS8rVDhZdUJ6N2tDZFg2cDJnR0txUUpFaUxISis4VlRsRlFZMUYwaE9GQ0VBTHVXR09rWU1IK1Q4Z2FNRVoyY2o3RzBBb1RGaXdnMDVmL3NrckFJUTZ0emhGZ0U1Zi9zbGJBSVE2OVRoRWtIV21nUGsvTzBZUmJRQmhNSTE2Q1QzWEJkUHlQbmJGMkZ2QTBRUzVQenREeEtBUU1qNTJ5ZFI1dVNrb0RQaHkwT0thNFNURzh2SEQ1ZnpIdVF1SHpYbEw5YVdLTEh6Uk5qcTIvN3k0Sm9yWWhFNXIvdk9lSURQVTdnOXo2V2gvUDNuTDlZWDJRaHJGVWpvSUplU0JzT0k5a1hZMndCOHprM09UOGhKMkFVQWNEczVPVDhoTjRvWkJ5Qm5KOEtCSXQ0QUJCRXVTQUNFcWlFQkVLcUdCRUNvR2hJQW9XcElBSVNxSVFFUXFvWUVRS2dhRWdDaGFrZ0FoS29oQVJDcWhnUkFxQm9TQUtGcUZETWJWQXlKWmhQR2pCNk93WVA2bzMvL1hIVElTRVZhYWdwaVl3MklpdEtqcnI0ZTFsb3JLcXB1NGJ2dmluSHV1MkljTHp5SndxSlRhRzUyaE50OFFrRkVqQUIwT2kybVRoNkhSeGJOeDcwajcwWlVsSTR6clNraEhxYUVlR1JsWldKZy85eTIvYlZXS3o0NzlDWGUzN1FOQnc5OUFhZlR5Wm5IS3k4L2o4V0w1Z215emVGdzR1NVJVMUZTVWlyOGhqejQzc3dwZVAxdmZ4U2Mvb2RQcmNUMm5aLzRUUlBwOW9lS2lLZ0NUWjU0UHo0L3NCMXJYLzhMN2hzendxL3oreU1oUGg0enBrMUV3ZnJYY096SWJtU2twMGxpbjA2bnhkTEZEd1Y4L21QTEhwYkVqa0NKZFB1RFFkRUNNQ1hFNHg5ci9vRDFiNjlHeng1ZEpjMjdjNmRzbUV6eGt1WDMvZnc1TUJoaVJKL1g3NjQrR0RaMG9HUjJCRXFrMng4b2loVkFkbllIN05yK0htYlBtaHB1VXdTUm1HakduTm5UUkovM3lNTnpaYkJHUEpGdWY2QW9NaTVRZWxvcU5xMy9HN0t6TW9NeGk1ZDRzNG5UdHVnQW5vWlBQTFlZdS9ZZUZKdytMVFVaRDA1NlFQUjFqUEh4dkdVYTZmWjcwaTdqQW5FUkV4T0QxOTkvU2JEeld5dzEyTDFuUHo3NTlETmNLTDZFOHZJcU5EWTFJVG5KaktTa1JOeVYyd2REaHd6QW1GSEQwYXRuTjhhNVZrc05wMjFOdGtiQk5yZlN1MWQzM05Xbko3NzQ4cmlnOUQ5Y3VoQjZ2VjcwZGVxdFZ0NHlqWFQ3VzVFN0xwRGllb0ZlL1BXenVDdTNEMjg2cDlPSmQ5NzdBSDkvYXdPdVhyN3FjN3pzWmdYS2JsYmc3TGZuOGVIV1hRQ0FvVU1HNE9FRmVaZy9kMFpBUDV3UUhsdVdMOGlCOUhxOTRGNmFVQkxwOW90RlVXMkFRUVA3NFJFQmhlcHdPUEgwZi8wS3ovM3FKVmhxYWdYbmY2TG9OSDY2Y2hYdUhUc1QyM2JzOGRzTkdpaVRKejZBamgzNTQxWFBualVGYWFrcGtsOC9XQ0xkZnJFb1NnQy8rc1V6MEdnMHZPbFcvT0xGdHFkNklGeTlWb0lubHY4Y3hSZXZCSndIRnpxZEZzc2VXY0NiN2xHRmRoMUd1djFpVVl3QWN2cjJ3cGpSL0FHWTl4MzRIQVVidDRiQUl2L1ltNXR4NjFZMTY3R0hGK1loTnRiQWVlNDlkdzltRE5CNVVuYXpRZ3J6ZUlsMCs2VkNNUUtZUDNjR2J4cVh5NFhuVndrZmNaUVRsOU9KOS83NUlldXhSTE1KYy9PbWM1N3JiK0RvbmZXYmdyWk5DSkZ1djFRb1JnQlRKbzNqVGZQNWthTzR4TkxnRFJmcjFtL2tuRnYwNk5KODF2MVpIVEx3NEpUeHJNY3VYN21HQXdjUFMyWWZINUZ1dnhRb1FnQ3BxY25vM3EwemI3b3QyM2FId0JyaGxKYVZZL2VlZmF6SCt2YnBpZEdqN3ZIWnYvU1JCWnhUT2Q1YVZ3Q24weVdwamY2SWRQdWxRQkVDNEtwUGVuT2k2TFRNbG9qbnpiY0xPSTk1VnhVTWhoaDhQMzhPYTFxcnRRNGJOKzJRMURZaFJMcjl3YUlJQVhUcDNKRTNUYTNWS2t1dlRiQWNMenlKazZlL1lUMDJhY0pZZE82VTNiWTlaL1kwSkNVbHNxYmR1SGtIYXExV09VejBTNlRiSHl5S0VFQm1aanB2bXJLeUNyaGN5bnk5dnNYeEZOVnF0VmkyeE4ybHlOVjRkTGxjV0x1Tyswa3NONUZ1ZnpBb1FnRHg4WEc4YVdwcmxmdDAyYjd6RTVSWFZMSWV5MStRQjZNeEZxTkgzWU9jdnIxWTB4dzRlQVFYTDRXdmNSL3A5Z2VESWdRUUV4M05tOFpxclF1QkpZRmh0OXV4ZnNObTFtTm1Vd0xtelpuaHQrdndyYmYvS1pkcGdvaDArNE5CRVFKb2JHcmlUUk1YWnd5QkpZSHo3bnViWWJmYldZODk4OVFQTUduQ1dOWmpseTVmeFdlZmZ5bW5hWUtJZFBzRFJSRUNxS3VyNTAxak1pV0V3SkxBS2Erb3hJNlA5cklleTg3dUFLMld2YWpYRjJ4UlJOc20wdTBQRkVVSW9LeXNuRGROUmthYW9IbEM0ZVROdGVLcUFqVzFWbXhWeUxleFFPVGJId2lLRU1DVnE5ZDUwNWdTNGdVTmxvV1RrNmUvUWVHSlU0TFRGMnpjaW9ZR200d1dpU1BTN1E4RVJRamcxT2t6Z3RJTkhUSkFaa3VDNTAyQkRVS24wNG0xNjk2WDJScnhSTHI5WWxHRUFDb3Fxd1ROOFFua205VlFzK3ZqZlNnVlVLWDdkUDhoWEwxV0VnS0x4QkhwOW90RkVRSUFnRTgrNWY4V2RleVlrZWphcFZNSXJBbWM1bWFIb0JtUlFwKzBvU2JTN1JlTFlnU3dlUXYvQnk0YWpRYS9YYlV5Qk5ZRXgvcC9ia1pqSS9jM3VkK2V1NEFqLy9vcWhCYUpJOUx0RjROaUJQRE5tWFA0MXhmOGhUcHh3bGprTDhnTGdVV0JjK3RXTmJidTJNTjVYT2xQejBpM1h3eUtFUUFBL1BiM2Z4WFVwL3luMy85UFVPMkJ6cDJ5OGRycWw5R2plNWVBOCtDRHEwdXh1dG9TMU9lY29TTFM3UmVLb3VJQ0ZWKzVqZysyN01KRFBGK0g2WFJhclBtLzMrSGVrWGZqcjYrOUxkak8vbmYxeGZ5ODZjaWJOUVY2dlI1dnZyc1I1dVFhMXJUOGNYVTBmdS9yZWxrNWVnOWtIejJOTVJvUlkzU1BiSHZtRXk5Z3dFK2F1RURLdHQ4VFZjVUZXdm5jaXhqWVB3ZDkrL1QwbTA2cjFXTFJ3anpNZUhBQ1B0cTlEM3YzZjRiejV5K2hvcklLVFUxMkpKcE5TRW95STZkdkx3d2RQQUJqN3h1SlByMTdNUElJTGk2UVMzUU1HamE4eThjcUlNcUZOSEdCbEcwL1YvNmV0TXU0UURaYkl4WisvMGZZdFcwOXNyTTc4S1kzbTAxWWxEOEhpemcrMUNBSWZ5aXFEZERLamRLYm1EVjNLYzVmdUJSdVU0aDJqaUlGQUFEWHJ0L0F0Rm1Mc0hQWHArRTJoV2pIS0ZZQUFHQ3BxY1ZqUDFxQlpZLy9WUElQTHE1ZUswRk5qWEkvc2lGQ2c2SUYwTXJ1UGZzeFp0d3NQUDdrc3poODVCZ2Nqc0JDR2xxdGRkaTlaejhlZnVRcERCODlEVGZMSXl1SUV5RTlHbk5HcnFqSjNEa0ZSVDc3enVZUDRVd3Z0aGRJQ0ltSlpvd2RNd0tEQi9WRC8vNjV5RXhQUTFwYUNtSU5NZERwb2xEZlVBK3J0UjRWRlZXNFVIeXBaWTJ3RTZmdzFWZEZzRGMzaTdxV0hQWlQvdExrTDlZWDJWQmNMNUFRcXFzdDJQSFJYdXo0YUsvc1B3RFJ2b21JS2hCQnlBVUpnRkExSkFCQzFaQUFDRlZEQWlCVURRbUFVRFVrQUVMVmtBQUlWVU1DSUZRTkNZQlFOU1FBUXRXUUFBaFZRd0lnVkEwSmdGQTFza3lIanM3b2hCNy82MTR4c1BYci9Zc3I1Nkh4ZWpFamJhZVZxeEUvYUhUYjlzME5mOGF0ajdrREx5Vk5tby9NSmI5bzIyNDhWd1RMQzQ4Q0FISTJGQUllY2V5TFYrU2g2Y1psMW56aUJveUVhY1FrR0hzUFJGUmlLalF4QmpqcmF0RlVYb0w2c3lkUWZYQWJtc3JZdjBMenZvNjlzaFRGUDVzTmw1MjUwRWY2d2g4alpjYVN0dTNTTjMrRDZvUGJHR215VnU5RGxrQ2JvenQwUWVMWW1URDJIUUo5UmtmbzRreHcyWnZncUsyR3ZiSVU5ZWYrRGV1L0Q2UGh3dGMrNStxTUNVaWFPQi94UThZZ09xc3JkTEh4Y0RiWjRMVFZ3MUZiamFieUV0akxTMUMxY3gyYUxWV3MxMmZEMjM1L1hIcHVJV3hYenJWdFMxbU9nU0pMWEtDRXlmTlkwNlZQbW91YTdXOHc5dG1MRGdJZUFraStmeFljUnovbXZGYnkySm1NN2ZxamV6bGp3U1NZeldpMk1ZL3BrdEtSdE94NVJIZnpYWnBWWjBwQ3JDa0pzVDM3SVdYNll0UWQyb2FhYmEvenhwclJwM1pBaDVtTFVYZHdDMk4vak1IQTJJNk5NOExGa3hlYnpacG9BOHp6bHNNNFlncmd0VWFDSmtvUGJXd2M5T25aTU9ZT1EwTHVVRlM5K2l3alRVcnVJS1E4L1FwMDVoVEdmcTNCQ0szQmlLakVWTVIwYWdsRDR6aDFDUGJyZ1gxeHgwZTgyWVFZUC9jdlJUbUdQeTZRUm9PMFlld3JpUnVHanNPMWQxNEJuTzRDcmptMEc2WUZQNEhPMkJKUVNkK3hKMnl4U1dnc3VlaHpmblJHUjRiak9tMzFzSjA2M0haOWI5dHFMUlkwZWRpbVQ4MUUxeFZyRU5YcUNDNFhxbmE5aTl2N05xUFpVb1dZVGoyUnZ1QnB4UFViRG1nMGlMcy9EN3JVTEZ4NmVUbmdjdHZNVmdieEV4ZWliUGY3Y05yY2E1bkYyR3lJOTBqVFVGZnY4L0VPbjgxYVF4eTZyUGdiREYzN3R1MnpYVHlEaWcvL2dZYnZUc0hsc0NNNnN3dE1JeWNoYWZJQ05OdWJHZGN3cHlURHZPUy8yNXpmVVZ1TjByZCtnL3F6UlhBMjJSQ2QyUm1tdThjaGFlSjg2RXhKc0ZwcVlCUGhFOTcyKzN1RDhaMEwrSmFqT1RrSmpSemxLRVZjSU1uYkFNYWNZZENudXVQNXVKcmQ2MDVGSmFXMU9KY0hMbnNUYXI1a1JuNHdqMzZRTlcvVGFHWTR4SnBqKytGcTRnc0E1U1o3K1V0dTV3ZFFzZlVObEwrL0d2YktVcmpzVGJCZFBJTnJmL3d4R29yZFZRaER2eEZJbWJhSU4yK2RLVWxRT3JGMGVQeC9HTTVmZitZNExyK3dETmFUUitDb3I0V3owUWJibFhNbzMvZ3FMajQ3QjdaaVp2VW51bHN1WWpxNkE0SlY3bHlIMnVNSDRiQmE0R3BxUk9QVjg2alk4am91UERNTnR6N2VBSmZUSWZrOWlFR3VjdVJDY2dFazNqZWRzVjI3OHkydjQ3NWhEeTJmZjhUWU5vMmE2dk9xQndEenFLbCt6L05IWEwvaGlPMDlxRzNiWWJXZ2F1YzZuM1N1WmpzcU5xMWg3RXVac1FRYVBmOUtsc25URmtGbkNyNUsyWXFoZXk1TUl5YTZiWE00Y09NZnEzenF5SzNZSzh0UTdtVjdWQVp6VlIxbkEvdHFtODVHRzI1dStBc2FyMTBJMHVyZ2tib2MvU0dwQUxReHNVaTR4MTM5c1ZlV3dYcHdDNXB1WG12Ymx6RHNBV2lOOFl6ekdzNmZSbE9wZXhWNGZXb0hHUHNNWnFTSjdka1AwWm51SDlOZWNRUDEzL3ArRk0xRndyQUhHTnZXVS8vaWRLUzZid3JocUhlSCtOTWxKTUxZWnhCcldtZERIV3lYdndYUVVsMUovZDRQQk52RWgvbmVLVXk3L25NVTlzcFNjWm00bVBYNTFKbExFZHQ3WUxDbVNZNmM1ZWdQU1FXUWNNOTRhQTN1b0trMVgrNEZYQzdVZk9GZWZWQVRIUVBUOElrKzUxb09NeU1PZTFlRHpGN1ZIOHZoWFlDSTFRa05QWmlOM3NhcmZwNTBMaWVhcmpQYklJYnVkM0drZFRIZUdFbmo1ektxZ01FUTI0dTVKRlJEc1cvdkRoOU5IcjB1QUtCUHowYlhWZXZRODYrN2tQM1U3NUE4SlIrR0xuMkNzbE1TWkN4SGYwZ3FBTE5YOWFibWl6MTMvdi9FYnpvQXNCelp6WERvaEJFVDI2b2RHcDBPcGhHVG1Pa1Bpd3ZSSGVYMVNuWFVzVWVGYmp0dXRYaWRuOHlaMW5ycUM5U2ZLUVFBYVBUUlNKdjdoQ2pidUlqeTZyVnhWTE92NXU2UDV0TExxRG0yejJlL1BpMExwbEZUa2JGNEJicTkvRDU2L0hrcm83b1ZLRDMrdEJVNUJVVSsvN3F1NG8vaUxWYzUra015QWVoVE1oQ1hPN1J0dTdIa0VteFh2cnZ6OTBVMFhqM2Zkc3pZWnhDaU16b3l6cmRYbHFIdXpzMERMZjNXcmVNRGNRUHVaZFFKNjgrZFJOTk4vcFVsbVloY1l0V25EZUwvYlZPKzhkVzJ2ODFqcGlFbXU3dTQ2N0hhRUh3V0FIRGp0ZWR4YSs5R3VCemNEZHpvRGwyUi9lTS9JSGxxdmpRWERSRHZjb3pLbEc4TkIwQkNBWmpIVEFjMDd1eGFuLzZ0V0x6ZkFtT1lqV1hBdDFIYld1M3hyZzZKYWZ5MjBseHppN0d0aXpQNVRlOTl2TG5HZi9kYXc0WC9vTGJ3empwbkdpM1NGaXdYYmFNM3pkWE1BU2xkWW1wQStianNUYmo1N2g5eDRla3BLSHY3WmRRYzNZZm0yK3hSOGRMbVBTbW93YzlGOFlvOG5NMGY0dlB2OHFwbGdzNzNMa2ZUVEhuYkF0SUt3SU8wZVU4aXA2QUlXV3NPSUtlZ0NPa0xudlpONy9XVXJmM3FBSncyOTZyeDhZTkhRNSthaVlTaDk3ZnRjelUxc3I3UytiQVZNNWRpamVuc1ovMEJqUmJSSFpsUGNOdkZiM2l2VWJGcFRkc1lSOExRK3hIYnM3OW9PejFwT0grYXNSM2JvMTlRK1RWWFYrSDIvczBvV2Yxem5IOXFNaTQ5dDdDbG5lYUIxbUJFVEZhM29LNFRMSjdsYUJnd0t1aHk5SWNrQW9qdE5RRFJIY1M5cXZScFdURDJaWWF4Y3pZMm9QYXJBMjNibWlnOXNwNTZDWnBvOTJvbnRZVUg0YXdYSDlTMjdhbHloL2dCOTNJKzZlSnloN1lOekFFdGcwZjE1MDd5WHFPeDVCS3FQZG9teHB5aGZsTHo0KzJjY2YxSFFKK2FHVlNlbnRpdW5FUEptbC9DWHU2MTNDbExGM1Fva2JvYy9TR0pBTHdidGNVL205MzI2cnV4Zkh6YjN4ZWVtZTczUEFDby9welp1UFh1ZnF3T29Qb0RBSFZmSDBQRGR5ZmJ0blVKaVVpWnZ0Z25uVVlYaGJTSG1OV1hxby9lNGV3eTlhYnl3NzhMVHN0SFEvRTNxRG5xZnR0cGREcDBlSHdWTkZGNjF2VDYxRXlrZTlrZTAzc3cwdk4vNHRQMTNJYkxCWmZESFMvVjVYQ2dxVnhzKzBwNnBDeEhmMGdpQU5OSWR3OU44KzBLUnArK0ovYUtHN0JYM0hDZk4zd0N0REhNZVI3MVp3czUrN3FiYjFlZzd1dGpBZHRac3VhWGpJbGVhWE9mUVBwRHk2RlB6WVJHSHcxRHR4eDBXcm1hOGNxMWZYMFVWYnMzQ0w2R3Zlb21idS83SUdBYnZTbDk0OFcyL25FQWlPdDNEN3I4ZWkzaUI0MkNOallPbXVnWUdMcjBSdnBEeTlIOWxTMHdlRmVUb3FLUU1uMHhlcTM1QkpuTG5rUDh3SHNSWlVxR0prb1BmVm9XTWhhdllMeTlyU2MrQytnTkt6VlNseU1Ya3N3Rzlhd3UxSjA1N2pkdDNabENKTjZaMEtZMUdKRnc5emhZam5oTWZuTzVZRG04RzZtekgvVTUxM0xrWThZOElySFlLOHR3K2ZuRnlINzY1WlkrZG8wV0tiT1dJV1VXU3dQTjVjU3RUejlBNDhmcmZBYVQrS2pjdmhhSkQ4eUdOall1WUZ0YmNkcnFjT1dGSHlCanljOWJSdEUxR3NUMjZJZE9LMS9sUDlrRHJjR0lwQW56a0RTQmZhSWlBRFJldTRDeWRiOFB5dDRlZjlyS2VhenNuVC9nOXFmOGkzQzNVcmw5TFpMRzVVSGpNYllrTlpKUGg2NC9jNExuK1BFMkFRQ0ErYjZaVEFHZ3BaZUhWUUFpKy83WnNGZVc0dkt2bDdSTWh4NDVHY2JlQXhDVm1BWk50QUhPK2xvMGxWOUgvUm4zZE9oQVpzczZyQlpVN1hvWGFmT2VETnBlb0tWdFZQcjZLbFR0ZkFlSlkyZkFtRE1VMFJtZG9JMUxnTXZlZUdjNmRCbnF6NTJFdGVnUTgzNHZmNHZTTjE1QVRKYytNSFRwamFpa2RPaU04UzFWSXFjVERxc0Z0cXZuWVMwOGlPcERPeGx6dDhLTncycUJkZjhtSkV4Zkt0czFJbko5QU1xZjhnZWtXUitBdmdnalZBMEpnRkExSkFCQzFaQUFDRlVUa1d1RUVaR0hGQTFXT2FBM0FDRTdiTTd2YjM4b0lRRVFzc0xuNU9FV0FRbUFrQTJoemgxT0VjZ1NGMGpzY2JtdlQvbUhQditzTlFkWVVuS1RVMUNFRzh2WncrbUlzVC84Y1lGWURHcXZJNUZLenorbm9DandtWVBCTTV3L0NSTzJjdkJYUG9xTUMwUW9nekE3ZjhSQUFtaUhrUE1MaHdUUXppRG5Gd2NOaExVajJKei94dkx4dzVVMFc1T0xjQTJLMFJ1Z25jRG0vR2Z6aDRodWlFcUpVS2NPNTRnd0NhQWRvRVRuYjRYUHVjTTlIVUl4VmFDVXJjTjg5bFhsRmJLa0pEeFJzdk8zY2paL2lHTG5Bb2tXQU52TjVCUVVCWFV6Yk03ZnVwOUV3RTBrT0g4clVqdTdWSUlLZXhXSXkvbUZIbGNya2VUOFNpYXNBaERxM0NRQ0p1VDgwaEUyQVloMWFoSkJDK1Q4MGhKUUkxaU9kb0FRdUFaNTJPYUVTSW1TODFlajgwdlpvQTU3RzRBSUhEVTZ2OVJJS29Cd2Y5eWdKdFRxL0ZMN1dNQUNVRUlmcmxwUnEvTnpFWXd2U2o0UUpyUXRVSlZYS0twaFc1VlhpQ3I0L3ZDUlBGOC9GUG0zSitTb1lRUlZCUXIyTFNCMGtJc0d3d2d1Z3ZWQldSckJZcFRLNTl6ay9BUWdYL3N5YUFGd0tWQUtFWkR6RXdDM0wwblJEcFdrRGNBMTJjbmZoODdla0xNVGJIQjlYQzlWSnd5TkF4Q3FSaklCY0NsU2JIZ01nbWhGenFwUEs1ck9PYU5FTFpEQmh6K0hGMW9kSXRSTktIMUk5QW94UXZEWEFKWjZBQzNTKytrcGZ5YWg5QjFBcGphQVAwTnB1Z1RCUmFpZEg1Q3hFY3duQWhJQzBRcWZQOGc1N1ViV1hpQSt3MGtJNmtiSTd5OTN1MUgyYmxBaE4wQkNVQmRDZis5UVRMZ01TVlNJMWhzUkd5dWVacHkyRDhRKzNFTDV1OHZTQytTSmR5OEJQZWtKZjNnN3Y5eTlXQ0dQQ3lUMGJVQ29pM0M5N2NNV0dJdUVRQURocithR1BUS2Nad0dRR05SQnVKM2VrN0FMd0JQdmdpRkJ0QStVNVBEZUtFb0EzZ2dwdUVnYjZxZjhsUVZOaHlaVURRbUFVRFVrQUVMVmtBQUlWVU1DSUZRTkNZQlFOU1FBUXRXUUFBaFZRd0lnVkEwSmdGQTFKQUJDMWZ3L2tCbHdibmI0MkR3QUFBQUFTVVZPUks1Q1lJST0iLCAic2l6ZXMiOiAiMTkyeDE5MiIsICJ0eXBlIjogImltYWdlL3BuZyIsICJwdXJwb3NlIjogImFueSBtYXNrYWJsZSJ9XX0=" />
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #131c31;
+      --surface-2: #1c2842;
+      --border: #2a3a5c;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --accent: #38bdf8;
+      --accent-soft: rgba(56, 189, 248, 0.14);
+      --green: #22c55e;
+      --green-soft: rgba(34, 197, 94, 0.15);
+      --amber: #f59e0b;
+      --amber-soft: rgba(245, 158, 11, 0.15);
+      --red: #ef4444;
+      --red-soft: rgba(239, 68, 68, 0.15);
+      --radius: 16px;
+      --safe-top: env(safe-area-inset-top, 0px);
+      --safe-bottom: env(safe-area-inset-bottom, 0px);
+    }
+
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      min-height: 100%;
+      overscroll-behavior-y: none;
+    }
+
+    body {
+      padding-top: calc(var(--safe-top) + 64px);
+      padding-bottom: calc(var(--safe-bottom) + 84px);
+    }
+
+    /* Top App Bar */
+    .topbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      padding: calc(var(--safe-top) + 10px) 16px 10px;
+      background: rgba(11, 17, 32, 0.92);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--border);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #0ea5e9, #2563eb);
+      display: grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 12px;
+      letter-spacing: 0.4px;
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .brand-title {
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1.15;
+    }
+
+    .brand-sub {
+      font-size: 11px;
+      color: var(--muted);
+    }
+
+    .progress-pill {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 6px 11px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    /* Container */
+    .container {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 12px 14px 20px;
+    }
+
+    .view {
+      display: none;
+      animation: fadeIn 0.18s ease;
+    }
+    .view.active {
+      display: block;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(4px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Bottom Navigation */
+    .bottom-nav {
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(19, 28, 49, 0.96);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border-top: 1px solid var(--border);
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      padding: 6px 6px calc(var(--safe-bottom) + 6px);
+    }
+
+    .nav-btn {
+      background: none;
+      border: none;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 3px;
+      padding: 6px 4px;
+      border-radius: 12px;
+      font-size: 11px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: color 0.15s, background 0.15s;
+    }
+
+    .nav-btn .ico {
+      font-size: 19px;
+      line-height: 1;
+    }
+
+    .nav-btn.active {
+      color: var(--accent);
+      background: var(--accent-soft);
+    }
+
+    /* Chips / Filters */
+    .chips {
+      display: flex;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 6px;
+      margin-bottom: 12px;
+      scrollbar-width: none;
+    }
+    .chips::-webkit-scrollbar { display: none; }
+
+    .chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      border-radius: 999px;
+      padding: 7px 13px;
+      font-size: 12px;
+      font-weight: 600;
+      white-space: nowrap;
+      cursor: pointer;
+    }
+    .chip.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #081226;
+    }
+
+    .controls-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .toggle-label {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .toggle-label input {
+      accent-color: var(--accent);
+      width: 16px;
+      height: 16px;
+    }
+
+    /* Flashcard 3D */
+    .card-scene {
+      perspective: 1100px;
+      margin: 6px 0 14px;
+    }
+
+    .flashcard {
+      position: relative;
+      width: 100%;
+      min-height: 270px;
+      transform-style: preserve-3d;
+      transition: transform 0.45s cubic-bezier(0.2, 0.8, 0.2, 1);
+      cursor: pointer;
+    }
+
+    .flashcard.flipped {
+      transform: rotateY(180deg);
+    }
+
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      background: linear-gradient(160deg, var(--surface), var(--surface-2));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+    }
+
+    .card-back {
+      transform: rotateY(180deg);
+      border-color: rgba(56, 189, 248, 0.45);
+    }
+
+    .card-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 4px 9px;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    .tag.learned {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+
+    .speak-btn {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 10px;
+      padding: 6px 11px;
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .card-main {
+      text-align: center;
+      padding: 16px 6px;
+    }
+
+    .term-en {
+      font-size: 28px;
+      font-weight: 800;
+      letter-spacing: -0.3px;
+      margin-bottom: 8px;
+      word-break: break-word;
+    }
+
+    .term-ru {
+      font-size: 21px;
+      font-weight: 700;
+      color: #e2e8f0;
+      line-height: 1.3;
+      margin-bottom: 12px;
+    }
+
+    .term-ex {
+      font-size: 13px;
+      line-height: 1.45;
+      color: var(--muted);
+      background: rgba(11, 17, 32, 0.55);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 12px;
+      text-align: left;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .card-hint {
+      text-align: center;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Action Buttons */
+    .btn-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .btn-row-3 {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr 1fr;
+      gap: 10px;
+    }
+
+    .btn {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 13px 14px;
+      font-size: 14px;
+      font-weight: 700;
+      cursor: pointer;
+      text-align: center;
+      transition: transform 0.08s, background 0.15s;
+    }
+    .btn:active { transform: scale(0.98); }
+
+    .btn-primary {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #081226;
+    }
+
+    .btn-green {
+      background: var(--green-soft);
+      border-color: rgba(34, 197, 94, 0.45);
+      color: #86efac;
+    }
+
+    .btn-amber {
+      background: var(--amber-soft);
+      border-color: rgba(245, 158, 11, 0.45);
+      color: #fcd34d;
+    }
+
+    .btn-ghost {
+      background: transparent;
+      color: var(--muted);
+      font-size: 13px;
+      padding: 10px;
+    }
+
+    /* Panels / Cards */
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .panel h3 {
+      margin: 0 0 10px;
+      font-size: 16px;
+    }
+
+    /* Quiz */
+    .quiz-q {
+      font-size: 22px;
+      font-weight: 800;
+      margin: 10px 0 16px;
+      line-height: 1.3;
+    }
+
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .opt-btn {
+      text-align: left;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 13px 14px;
+      font-size: 14px;
+      font-weight: 600;
+      line-height: 1.35;
+      cursor: pointer;
+    }
+    .opt-btn.correct {
+      background: var(--green-soft);
+      border-color: var(--green);
+      color: #bbf7d0;
+    }
+    .opt-btn.wrong {
+      background: var(--red-soft);
+      border-color: var(--red);
+      color: #fecaca;
+    }
+    .opt-btn:disabled { cursor: default; }
+
+    .feedback-box {
+      margin-top: 14px;
+      padding: 12px;
+      border-radius: 12px;
+      font-size: 13px;
+      line-height: 1.45;
+      border: 1px solid var(--border);
+      background: rgba(11, 17, 32, 0.6);
+    }
+
+    /* CMM Practice */
+    .cmm-doc {
+      background: #0d1526;
+      border: 1px solid #334155;
+      border-left: 4px solid var(--accent);
+      border-radius: 12px;
+      padding: 14px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+      font-size: 13.5px;
+      line-height: 1.65;
+      color: #e2e8f0;
+      margin-bottom: 12px;
+    }
+
+    .cmm-word {
+      color: #7dd3fc;
+      border-bottom: 1px dashed #38bdf8;
+      cursor: pointer;
+      font-weight: 700;
+      padding: 0 2px;
+      border-radius: 4px;
+    }
+    .cmm-word.active {
+      background: var(--accent);
+      color: #081226;
+      border-bottom: none;
+    }
+
+    .tooltip-bar {
+      min-height: 40px;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 9px 12px;
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cmm-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    /* Dictionary & Cheatsheet */
+    .search-input {
+      width: 100%;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      border-radius: 14px;
+      padding: 12px 14px;
+      font-size: 15px;
+      margin-bottom: 12px;
+      outline: none;
+    }
+    .search-input:focus {
+      border-color: var(--accent);
+    }
+
+    .dict-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 12px 14px;
+      margin-bottom: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .dict-en {
+      font-weight: 700;
+      font-size: 15px;
+      color: #fff;
+    }
+    .dict-ru {
+      font-size: 13px;
+      color: #cbd5e1;
+      margin-top: 3px;
+    }
+    .dict-ex {
+      font-size: 12px;
+      color: var(--muted);
+      margin-top: 5px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    }
+
+    .cheat-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(135px, 1fr));
+      gap: 8px;
+      margin-top: 8px;
+    }
+
+    .cheat-cell {
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 8px 10px;
+      font-size: 12px;
+    }
+    .cheat-cell strong {
+      color: var(--accent);
+      font-size: 14px;
+    }
+
+    .warn-strip {
+      border-radius: 10px;
+      padding: 9px 11px;
+      font-size: 12.5px;
+      margin-bottom: 7px;
+      line-height: 1.35;
+    }
+    .warn-red { background: var(--red-soft); border: 1px solid rgba(239,68,68,.4); }
+    .warn-amber { background: var(--amber-soft); border: 1px solid rgba(245,158,11,.4); }
+    .warn-blue { background: var(--accent-soft); border: 1px solid rgba(56,189,248,.4); }
+
+    .empty-state {
+      text-align: center;
+      padding: 36px 16px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-badge">CMM</div>
+      <div>
+        <div class="brand-title">CMM English Trainer</div>
+        <div class="brand-sub">ATA iSpec 2200 • Авионика</div>
+      </div>
+    </div>
+    <div class="progress-pill" id="globalProgress">0 / 73</div>
+  </header>
+
+  <main class="container">
+
+    <!-- VIEW 1: FLASHCARDS -->
+    <section id="view-cards" class="view active">
+      <div class="chips" id="cardCats"></div>
+      <div class="controls-row">
+        <label class="toggle-label">
+          <input type="checkbox" id="onlyUnlearned" />
+          Только неизученные
+        </label>
+        <span id="cardCounter">1 / 73</span>
+      </div>
+
+      <div id="cardArea">
+        <div class="card-scene">
+          <div class="flashcard" id="flashcard">
+            <div class="card-face card-front">
+              <div class="card-top">
+                <span class="tag" id="cardCatTag">Категория</span>
+                <button class="speak-btn" id="speakFront" type="button">🔊 Озвучить</button>
+              </div>
+              <div class="card-main">
+                <div class="term-en" id="cardEn">Verify</div>
+                <div class="card-hint">Нажмите на карточку, чтобы увидеть перевод и пример из CMM</div>
+              </div>
+              <div class="card-top">
+                <span class="tag learned" id="cardLearnedTag" style="visibility:hidden;">✓ Изучено</span>
+                <span style="font-size:12px;color:var(--muted);">Тап → переворот</span>
+              </div>
+            </div>
+
+            <div class="card-face card-back">
+              <div class="card-top">
+                <span class="tag" id="cardCatTagBack">Категория</span>
+                <button class="speak-btn" id="speakBack" type="button">🔊 Пример</button>
+              </div>
+              <div class="card-main">
+                <div class="term-ru" id="cardRu">Перевод</div>
+                <div class="term-ex" id="cardEx">Example</div>
+              </div>
+              <div class="card-hint">Нажмите снова, чтобы вернуться к термину</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="btn-row">
+          <button class="btn btn-amber" id="btnNeedStudy" type="button">↻ Учить ещё</button>
+          <button class="btn btn-green" id="btnMarkLearned" type="button">✓ Знаю</button>
+        </div>
+        <div class="btn-row-3">
+          <button class="btn" id="btnPrevCard" type="button">← Назад</button>
+          <button class="btn" id="btnShuffle" type="button">🔀 Перемешать</button>
+          <button class="btn" id="btnNextCard" type="button">Вперёд →</button>
+        </div>
+      </div>
+
+      <div id="cardEmpty" class="empty-state panel" style="display:none;">
+        <div style="font-size:32px;margin-bottom:8px;">🎉</div>
+        <div style="font-weight:700;color:var(--text);margin-bottom:6px;">Все термины в этой категории изучены!</div>
+        <div style="font-size:13px;margin-bottom:14px;">Снимите галочку «Только неизученные» или перейдите в Тест.</div>
+        <button class="btn btn-primary" id="btnResetFilter" type="button">Показать все слова</button>
+      </div>
+    </section>
+
+    <!-- VIEW 2: QUIZ -->
+    <section id="view-quiz" class="view">
+      <div class="chips" id="quizModeChips">
+        <button class="chip active" data-mode="en2ru">EN → RU</button>
+        <button class="chip" data-mode="ru2en">RU → EN</button>
+        <button class="chip" data-mode="mix">Смешанный</button>
+      </div>
+
+      <div class="panel" id="quizBox">
+        <div class="controls-row" style="margin-bottom:6px;">
+          <span id="quizStep">Вопрос 1 из 10</span>
+          <span id="quizScore" style="color:var(--green);font-weight:700;">Верно: 0</span>
+        </div>
+        <div class="quiz-q" id="quizQuestion">...</div>
+        <div class="quiz-options" id="quizOptions"></div>
+        <div class="feedback-box" id="quizFeedback" style="display:none;"></div>
+        <button class="btn btn-primary" id="btnQuizNext" style="display:none;width:100%;margin-top:12px;" type="button">Следующий вопрос →</button>
+      </div>
+
+      <div class="panel" id="quizResult" style="display:none;">
+        <h3 id="quizResultTitle">Результат</h3>
+        <p id="quizResultSub" style="color:var(--muted);font-size:14px;margin-top:0;"></p>
+        <div id="quizMistakes"></div>
+        <div class="btn-row" style="margin-top:14px;">
+          <button class="btn btn-primary" id="btnQuizRestart" type="button">Новый раунд</button>
+          <button class="btn btn-amber" id="btnQuizRetryMistakes" type="button" style="display:none;">Ошибки ещё раз</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 3: CMM PRACTICE -->
+    <section id="view-cmm" class="view">
+      <div class="chips" id="cmmTabs"></div>
+
+      <div class="panel">
+        <div class="controls-row" style="margin-bottom:8px;">
+          <span class="tag" id="cmmSectionTag">Section</span>
+          <span id="cmmDoneBadge" class="tag learned" style="display:none;">✓ Пройдено</span>
+        </div>
+        <h3 id="cmmTitle">Заголовок</h3>
+        <div style="font-size:12px;color:var(--muted);margin-bottom:8px;">Нажимайте на подсвеченные слова в тексте мануала, чтобы увидеть перевод:</div>
+        <div class="cmm-doc" id="cmmDoc"></div>
+        <div class="tooltip-bar" id="cmmTooltip">
+          <span>👆 Нажмите на любое голубое слово в тексте CMM</span>
+        </div>
+
+        <h3 style="margin-top:14px;font-size:15px;">1. Вставьте правильный термин</h3>
+        <div style="font-size:13.5px;color:#cbd5e1;margin-bottom:6px;" id="cmmBlankPrompt"></div>
+        <div class="cmm-grid" id="cmmBlankOpts"></div>
+        <div class="feedback-box" id="cmmBlankFb" style="display:none;"></div>
+
+        <h3 style="margin-top:18px;font-size:15px;">2. Решение техника по CMM</h3>
+        <div style="font-size:13.5px;color:#cbd5e1;margin-bottom:10px;line-height:1.45;" id="cmmDecQ"></div>
+        <div class="quiz-options" id="cmmDecOpts"></div>
+        <div class="feedback-box" id="cmmDecFb" style="display:none;"></div>
+      </div>
+    </section>
+
+    <!-- VIEW 4: DICTIONARY & CHEAT SHEET -->
+    <section id="view-dict" class="view">
+      <input type="search" id="dictSearch" class="search-input" placeholder="Поиск по EN, RU или примеру..." />
+
+      <div class="panel">
+        <h3>Шпаргалка по CMM и западным схемам</h3>
+        <div class="warn-strip warn-red"><strong>WARNING</strong> — угроза жизни и здоровью человека (высокое напряжение, химия).</div>
+        <div class="warn-strip warn-amber"><strong>CAUTION</strong> — риск повредить плату или блок (ESD, перегрев, полярность).</div>
+        <div class="warn-strip warn-blue"><strong>NOTE</strong> — справочное пояснение для облегчения работы.</div>
+
+        <div style="font-size:12px;color:var(--muted);margin-top:12px;font-weight:600;">Обозначения на западных схемах (Ref Des):</div>
+        <div class="cheat-grid">
+          <div class="cheat-cell"><strong>CR</strong> — Диод / TVS / Зенер</div>
+          <div class="cheat-cell"><strong>Q</strong> — Транзистор</div>
+          <div class="cheat-cell"><strong>U</strong> — Микросхема</div>
+          <div class="cheat-cell"><strong>J / P</strong> — Розетка / Вилка</div>
+          <div class="cheat-cell"><strong>L</strong> — Дроссель / катушка</div>
+          <div class="cheat-cell"><strong>TP</strong> — Контрольная точка</div>
+          <div class="cheat-cell"><strong>F</strong> — Предохранитель</div>
+          <div class="cheat-cell"><strong>RV</strong> — Варистор</div>
+        </div>
+
+        <div style="font-size:12px;color:var(--muted);margin-top:12px;font-weight:600;">Разделы CMM (ATA iSpec 2200):</div>
+        <div style="font-size:12px;color:#cbd5e1;line-height:1.55;margin-top:5px;">
+          <b>1001</b> Testing &amp; Fault Isolation • <b>2001</b> Schematics • <b>3001</b> Disassembly •
+          <b>4001</b> Cleaning • <b>5001</b> Inspection • <b>6001</b> Repair •
+          <b>7001</b> Assembly • <b>9001</b> Special Tools • <b>10001</b> IPL
+        </div>
+      </div>
+
+      <div id="dictList"></div>
+
+      <div style="text-align:center;margin-top:14px;">
+        <button class="btn btn-ghost" id="btnResetProgress" type="button">Сбросить весь прогресс</button>
+      </div>
+    </section>
+
+  </main>
+
+  <nav class="bottom-nav">
+    <button class="nav-btn active" data-view="cards" type="button">
+      <span class="ico">🗂️</span><span>Карточки</span>
+    </button>
+    <button class="nav-btn" data-view="quiz" type="button">
+      <span class="ico">🎯</span><span>Тест</span>
+    </button>
+    <button class="nav-btn" data-view="cmm" type="button">
+      <span class="ico">📘</span><span>CMM</span>
+    </button>
+    <button class="nav-btn" data-view="dict" type="button">
+      <span class="ico">🔍</span><span>Словарь</span>
+    </button>
+  </nav>
+
+<script>
+const TERMS = [{"id": 1, "cat": "procedures", "en": "WARNING", "ru": "Опасность для жизни и здоровья человека", "ex": "WARNING: Disconnect 115V AC power prior to touching internal circuits."}, {"id": 2, "cat": "procedures", "en": "CAUTION", "ru": "Риск повредить оборудование или плату", "ex": "CAUTION: Observe ESD precautions when handling the circuit card assembly."}, {"id": 3, "cat": "procedures", "en": "NOTE", "ru": "Важная справочная информация", "ex": "NOTE: Record all measured values on the shop traveler sheet."}, {"id": 4, "cat": "procedures", "en": "Verify", "ru": "Убедиться, подтвердить соответствие", "ex": "Verify that the CMM revision matches the List of Effective Pages."}, {"id": 5, "cat": "procedures", "en": "Ensure", "ru": "Обеспечить, удостовериться", "ex": "Ensure the test bench power supply is turned OFF before connecting J1."}, {"id": 6, "cat": "procedures", "en": "Measure", "ru": "Измерить", "ex": "Measure the DC voltage between TP3 and GND using a calibrated DMM."}, {"id": 7, "cat": "procedures", "en": "Record", "ru": "Записать показания (в карту)", "ex": "Record the resistance reading before replacing the component."}, {"id": 8, "cat": "procedures", "en": "Disconnect", "ru": "Отключить (разъём, питание)", "ex": "Disconnect the main harness from receptacle J2."}, {"id": 9, "cat": "procedures", "en": "Isolate", "ru": "Изолировать (отсоединить цепь)", "ex": "Isolate the +5V rail to locate the short circuit."}, {"id": 10, "cat": "procedures", "en": "Remove / Install", "ru": "Снять (демонтировать) / установить", "ex": "Remove four screws securing the heat sink and install a new thermal pad."}, {"id": 11, "cat": "procedures", "en": "Replace / Discard", "ru": "Заменить / утилизировать (выбросить)", "ex": "Remove blown fuse F1 and discard it; replace with an IPL-approved part."}, {"id": 12, "cat": "procedures", "en": "Inspect", "ru": "Осмотреть (провести контроль)", "ex": "Visually inspect all solder joints under 10x magnification."}, {"id": 13, "cat": "procedures", "en": "Adjust / Align", "ru": "Отрегулировать / настроить", "ex": "Adjust potentiometer R14 until TP2 reads 5.00 V ± 0.05 V."}, {"id": 14, "cat": "procedures", "en": "Torque", "ru": "Затянуть с заданным моментом", "ex": "Torque mounting screws to 0.6 N·m using a calibrated torque driver."}, {"id": 15, "cat": "procedures", "en": "Prior to / Subsequent to", "ru": "До выполнения / после выполнения", "ex": "Prior to conformal coating, clean the rework area thoroughly."}, {"id": 16, "cat": "testing", "en": "Continuity", "ru": "Целостность цепи («прозвонка»)", "ex": "Check continuity between pin J1-4 and the input terminal of fuse F1."}, {"id": 17, "cat": "testing", "en": "Open circuit", "ru": "Обрыв цепи", "ex": "An infinite resistance reading indicates an open circuit in trace L4."}, {"id": 18, "cat": "testing", "en": "Short circuit", "ru": "Короткое замыкание (КЗ)", "ex": "Check for a short circuit to GND on the +28V input rail."}, {"id": 19, "cat": "testing", "en": "Resistance", "ru": "Сопротивление (постоянному току)", "ex": "Measure resistance across resistor R12 with power removed."}, {"id": 20, "cat": "testing", "en": "Impedance", "ru": "Полное сопротивление (переменному току)", "ex": "Verify input impedance of the RF stage is 50 Ohms."}, {"id": 21, "cat": "testing", "en": "Voltage drop", "ru": "Падение напряжения", "ex": "Measure the forward voltage drop across diode CR4 (expected 0.5–0.7 V)."}, {"id": 22, "cat": "testing", "en": "Ripple", "ru": "Пульсации напряжения", "ex": "Output ripple on the +12V rail must not exceed 50 mV peak-to-peak."}, {"id": 23, "cat": "testing", "en": "Leakage current", "ru": "Ток утечки", "ex": "High leakage current indicates a degraded electrolytic capacitor."}, {"id": 24, "cat": "testing", "en": "Inrush current", "ru": "Пусковой ток (бросок при включении)", "ex": "Thermistor RT1 limits the initial inrush current at power-up."}, {"id": 25, "cat": "testing", "en": "Ground (GND) / Return", "ru": "Земля (общий 0V) / обратный провод", "ex": "Connect the black multimeter probe to the 28V DC Return pin."}, {"id": 26, "cat": "testing", "en": "Power rail", "ru": "Шина питания (+5V, +12V, +28V)", "ex": "Verify all secondary power rails are within limits."}, {"id": 27, "cat": "testing", "en": "Test point (TP)", "ru": "Контрольная точка на плате", "ex": "Attach the oscilloscope probe to test point TP7."}, {"id": 28, "cat": "testing", "en": "Pinout", "ru": "Распиновка (назначение выводов)", "ex": "Refer to Table 201 for connector J3 pinout and signal names."}, {"id": 29, "cat": "testing", "en": "Reference designator", "ru": "Позиционное обозначение (R12, C4, U3)", "ex": "Locate reference designator CR1 on the Power Supply CCA."}, {"id": 30, "cat": "testing", "en": "Within limits", "ru": "В пределах допуска", "ex": "If all ATP readings are within limits, proceed to final inspection."}, {"id": 31, "cat": "testing", "en": "Out of tolerance", "ru": "Выход за пределы допуска", "ex": "Voltage at TP4 is out of tolerance; refer to Fault Isolation Table 102."}, {"id": 32, "cat": "testing", "en": "Intermittent fault", "ru": "Плавающая (периодическая) неисправность", "ex": "Thermal cycling helps reproduce an intermittent fault on the CCA."}, {"id": 33, "cat": "testing", "en": "Blown fuse", "ru": "Перегоревший предохранитель", "ex": "Do not replace a blown fuse until the cause of overcurrent is found."}, {"id": 34, "cat": "pcb", "en": "CCA (Circuit Card Assembly)", "ru": "Собранная печатная плата с деталями", "ex": "Remove the Power Supply CCA from the LRU chassis."}, {"id": 35, "cat": "pcb", "en": "Through-hole (THT)", "ru": "Выводной монтаж (в отверстия платы)", "ex": "Desolder the through-hole leads carefully to avoid pad damage."}, {"id": 36, "cat": "pcb", "en": "SMD / SMT", "ru": "Поверхностный монтаж (SMD-компоненты)", "ex": "Use hot air tweezers to remove the damaged SMD resistor."}, {"id": 37, "cat": "pcb", "en": "Trace / Track", "ru": "Токопроводящая дорожка на плате", "ex": "Inspect the PCB for burnt or delaminated traces near Q2."}, {"id": 38, "cat": "pcb", "en": "Pad / Land", "ru": "Контактная площадка для пайки", "ex": "Excessive iron temperature can cause a lifted pad."}, {"id": 39, "cat": "pcb", "en": "Via", "ru": "Межслойное переходное отверстие", "ex": "Check continuity through the via connecting top and bottom layers."}, {"id": 40, "cat": "pcb", "en": "Lifted pad", "ru": "Отслоившаяся контактная площадка", "ex": "If a lifted pad occurs, consult CMM Repair 6001 for approved limits."}, {"id": 41, "cat": "pcb", "en": "Delamination", "ru": "Расслоение текстолита платы", "ex": "Severe PCB delamination or charring requires scrapping the card."}, {"id": 42, "cat": "pcb", "en": "Rework", "ru": "Перепайка, доработка пайки", "ex": "Perform rework in accordance with J-STD-001 and CMM 6001."}, {"id": 43, "cat": "pcb", "en": "Solder fillet", "ru": "Галтель припоя (форма паяного шва)", "ex": "A good joint has a smooth, shiny, concave solder fillet."}, {"id": 44, "cat": "pcb", "en": "Cold solder joint", "ru": "«Холодная» пайка (непропай)", "ex": "Dull, grainy appearance indicates a cold solder joint."}, {"id": 45, "cat": "pcb", "en": "Solder bridge", "ru": "Перемычка («сопля») припоя между контактами", "ex": "Remove the solder bridge between U4 pins 7 and 8 using solder wick."}, {"id": 46, "cat": "pcb", "en": "Conformal coating", "ru": "Влагозащитное покрытие (лак на плате)", "ex": "Remove conformal coating locally prior to desoldering capacitor C11."}, {"id": 47, "cat": "pcb", "en": "Solder wick (braid)", "ru": "Оплётка для удаления припоя", "ex": "Clean residual solder from the pads using rosin-coated solder wick."}, {"id": 48, "cat": "pcb", "en": "Heat sink", "ru": "Радиатор охлаждения", "ex": "Apply a thin layer of thermal compound between Q1 and the heat sink."}, {"id": 49, "cat": "pcb", "en": "Harness / Loom", "ru": "Жгут проводов", "ex": "Inspect the internal wiring harness for chafing or pinched wires."}, {"id": 50, "cat": "pcb", "en": "Receptacle / Plug", "ru": "Розетка («мама») / вилка («папа»)", "ex": "Check receptacle J1 for bent or recessed contact pins."}, {"id": 51, "cat": "qa", "en": "Effectivity", "ru": "Применимость (к конкретным P/N или S/N)", "ex": "Check the effectivity code in the IPL before ordering replacement parts."}, {"id": 52, "cat": "qa", "en": "Consumables", "ru": "Расходные материалы (флюс, лак, салфетки)", "ex": "Use only consumables listed in CMM Section 9001."}, {"id": 53, "cat": "qa", "en": "Alternate part", "ru": "Официально одобренный аналог детали", "ex": "Install the listed P/N or an IPL-approved alternate part."}, {"id": 54, "cat": "qa", "en": "Supersedes", "ru": "Заменяет собой (новый P/N вместо старого)", "ex": "Part number 502-41B supersedes 502-41A per Service Bulletin 12."}, {"id": 55, "cat": "qa", "en": "Shelf life", "ru": "Срок годности (паста, лак, клей)", "ex": "Verify conformal coating shelf life has not expired before application."}, {"id": 56, "cat": "qa", "en": "Calibrated / Due date", "ru": "Поверенный прибор / срок след. поверки", "ex": "Confirm the DMM calibration sticker due date is valid."}, {"id": 57, "cat": "qa", "en": "Serviceable", "ru": "Исправен, годен к эксплуатации", "ex": "Attach a serviceable tag after successful completion of the ATP."}, {"id": 58, "cat": "qa", "en": "Unserviceable", "ru": "Неисправен (не годен)", "ex": "Tag the failed SRU as unserviceable and log the failure symptom."}, {"id": 59, "cat": "qa", "en": "BER (Beyond Economical Repair)", "ru": "Ремонт экономически нецелесообразен", "ex": "A severely burnt multi-layer PCB is often declared BER."}, {"id": 60, "cat": "qa", "en": "Quarantine", "ru": "Зона карантина (для сомнительных деталей)", "ex": "Place parts with missing traceability documents in quarantine."}, {"id": 61, "cat": "qa", "en": "Sign-off / Stamp", "ru": "Подпись / личное клеймо исполнителя", "ex": "Each critical inspection step requires an inspector sign-off."}, {"id": 62, "cat": "qa", "en": "Comply with", "ru": "Выполнить требования (бюллетеня, норм)", "ex": "Comply with Mandatory Service Bulletin SB-24-03 prior to assembly."}, {"id": 63, "cat": "abbr", "en": "CMM", "ru": "Component Maintenance Manual — руководство по ремонту компонента", "ex": "Perform all tests strictly in accordance with CMM 34-21-05."}, {"id": 64, "cat": "abbr", "en": "LRU", "ru": "Line Replaceable Unit — съёмный агрегат с борта самолёта", "ex": "The faulty LRU was removed at the line station and sent to the shop."}, {"id": 65, "cat": "abbr", "en": "SRU", "ru": "Shop Replaceable Unit — сменная плата или модуль внутри LRU", "ex": "Fault isolation pointed to the A2 Power Supply SRU."}, {"id": 66, "cat": "abbr", "en": "IPL", "ru": "Illustrated Parts List — каталог разрешённых деталей в CMM", "ex": "Verify the exact capacitor P/N in the IPL (Section 10001)."}, {"id": 67, "cat": "abbr", "en": "LEP", "ru": "List of Effective Pages — лист действующих страниц CMM", "ex": "Check the LEP to confirm no Temporary Revisions are missing."}, {"id": 68, "cat": "abbr", "en": "SB", "ru": "Service Bulletin — сервисный бюллетень (доработка)", "ex": "Check the modification plate on the LRU to see which SBs are incorporated."}, {"id": 69, "cat": "abbr", "en": "NFF", "ru": "No Fault Found — неисправность на стенде не подтвердилась", "ex": "The unit passed all bench and thermal tests and was classified NFF."}, {"id": 70, "cat": "abbr", "en": "ESD", "ru": "Electrostatic Discharge — электростатический разряд", "ex": "Test your ESD wrist strap before opening the unit cover."}, {"id": 71, "cat": "abbr", "en": "BITE", "ru": "Built-In Test Equipment — встроенная самодиагностика блока", "ex": "Download stored BITE fault codes before clearing memory."}, {"id": 72, "cat": "abbr", "en": "ATP", "ru": "Acceptance Test Procedure — полные выходные испытания после ремонта", "ex": "Complete the full ATP even after replacing a single TVS diode."}, {"id": 73, "cat": "abbr", "en": "FOD", "ru": "Foreign Object Debris — посторонние предметы (обрезки ножек, шарики припоя)", "ex": "Inspect the chassis interior for FOD before closing the cover."}];
+const CMM_CASES = [{"id": "cmm1", "section": "Front Matter • LEP & Receiving", "title": "Приёмка блока и проверка документации", "badge": "0001", "text": ["PRIOR TO starting any maintenance on the ", {"w": "LRU", "t": "съёмный авиационный блок"}, ", ", {"w": "verify", "t": "убедитесь / проверьте"}, " that the ", {"w": "CMM", "t": "руководство по ремонту компонента"}, " revision status matches the current ", {"w": "LEP", "t": "лист действующих страниц"}, ". Check the unit modification plate to confirm whether Mandatory ", {"w": "SB", "t": "сервисный бюллетень"}, "-24-08 has been incorporated. ", {"w": "CAUTION", "t": "риск повредить оборудование"}, ": Observe ", {"w": "ESD", "t": "защита от статики"}, " precautions before handling any internal ", {"w": "SRU", "t": "сменная плата/модуль внутри блока"}, "."], "blank_prompt": "Заполните пропуск в процедуре: «_____ that the CMM revision status matches the current LEP.»", "blank_options": ["Discard", "Verify", "Torque", "Desolder"], "blank_answer": "Verify", "decision_q": "Вы получили блок на стол, но в бумажной папке CMM отсутствует последняя страница в LEP, а на шильдике нет отметки об обязательном SB-24-08. Ваши действия?", "decision_options": ["Сразу вскрыть блок и начать диагностику по старой версии CMM", "Остановить работу, запросить актуальную ревизию CMM и уточнить выполнение обязательного SB", "Найти похожую схему в интернете и проверить напряжения питания", "Оформить блок как NFF без подключения к стенду"], "decision_answer": 1, "decision_explain": "В авиации запрещено работать по неактуальной документации. Сначала проверяют ревизию по LEP и применимость обязательных сервисных бюллетеней (Mandatory SB)."}, {"id": "cmm2", "section": "Section 1001 • Testing & Fault Isolation", "title": "Входной тест питания и поиск КЗ", "badge": "1001", "text": ["1. ", {"w": "Disconnect", "t": "отключите"}, " all external power. Check ", {"w": "continuity", "t": "целостность цепи (прозвонка)"}, " across input fuse F1. If F1 is ", {"w": "blown", "t": "перегоревший"}, ", ", {"w": "measure", "t": "измерьте"}, " resistance between the +28V ", {"w": "power rail", "t": "шина питания"}, " and ", {"w": "GND", "t": "общий провод 0V"}, ". 2. A reading near 0 Ohms indicates a ", {"w": "short circuit", "t": "короткое замыкание"}, ". ", {"w": "Isolate", "t": "изолируйте / отключите"}, " TVS diode CR1 (suppressor) and re-check resistance. 3. ", {"w": "Record", "t": "запишите показания"}, " all values using a ", {"w": "calibrated", "t": "поверенный"}, " DMM."], "blank_prompt": "Заполните пропуск: «A reading near 0 Ohms between +28V and GND indicates a _____.»", "blank_options": ["open circuit", "short circuit", "shelf life", "solder fillet"], "blank_answer": "short circuit", "decision_q": "Предохранитель F1 перегорел (в обрыве). После выпаивания защитного супрессора CR1 сопротивление на шине +28V перестало быть 0 Ом и пришло в норму. Что делать?", "decision_options": ["Впаять новый F1, а CR1 не ставить — плата и так будет работать", "Поставить перемычку вместо F1, чтобы проверить ток", "Заменить оба элемента (CR1 и F1) на детали строго по IPL, проверить обвязку и провести тест", "Заменить только предохранитель F1 без замены CR1"], "decision_answer": 2, "decision_explain": "Пробитый супрессор CR1 был причиной перегорания F1, защитив схему. В авиации запрещено оставлять узел без защиты или ставить нештатные детали — меняют оба элемента строго по IPL."}, {"id": "cmm3", "section": "Section 1001 • Ripple & Tolerance Check", "title": "Проверка пульсаций на контрольной точке", "badge": "1001", "text": ["Apply +28V DC to ", {"w": "receptacle", "t": "розетка разъёма на блоке"}, " J1 (pins A and B). Measure voltage at ", {"w": "test point", "t": "контрольная точка"}, " TP4 relative to ", {"w": "Return", "t": "обратный провод (минус/0V)"}, ". Expected reading: +5.00 V ± 0.10 V. Using an oscilloscope, measure AC ", {"w": "ripple", "t": "пульсации напряжения"}, " at TP4 (max 50 mV p-p). If ripple is ", {"w": "out of tolerance", "t": "выход за пределы допуска"}, ", inspect smoothing capacitor C14 for high ESR or ", {"w": "leakage current", "t": "ток утечки"}, "."], "blank_prompt": "Заполните пропуск: «Using an oscilloscope, measure AC _____ at TP4 (max 50 mV p-p).»", "blank_options": ["ripple", "torque", "delamination", "quarantine"], "blank_answer": "ripple", "decision_q": "На контрольной точке TP4 постоянное напряжение составляет +4.98 В, но осциллограф показывает пульсации 320 мВ p-p (при норме до 50 мВ). Каков вывод?", "decision_options": ["Напряжение +4.98 В в допуске, значит блок полностью исправен", "Параметр Out of tolerance — вероятен высохший сглаживающий конденсатор C14 (высокий ESR)", "Нужно увеличить входное напряжение с +28 В до +32 В", "Это нормальная работа диодного моста"], "decision_answer": 1, "decision_explain": "Пульсации 320 мВ в 6 раз превышают допуск 50 мВ. Даже при нормальном среднем напряжении высохший электролит с высоким ESR перестаёт сглаживать провалы."}, {"id": "cmm4", "section": "Section 4001 • Cleaning & Coating Removal", "title": "Удаление влагозащитного лака и очистка", "badge": "4001", "text": [{"w": "WARNING", "t": "угроза здоровью (токсичная химия)"}, ": Use approved solvent only in a ventilated area and wear eye protection. ", {"w": "Prior to", "t": "до выполнения"}, " desoldering, locally remove ", {"w": "conformal coating", "t": "влагозащитный лак"}, " around capacitor C11. ", {"w": "Subsequent to", "t": "после выполнения"}, " ", {"w": "rework", "t": "перепайка / доработка"}, ", clean all flux residue using ", {"w": "consumables", "t": "расходные материалы"}, " listed in Section 9001. Verify coating ", {"w": "shelf life", "t": "срок годности"}, " before re-application."], "blank_prompt": "Заполните пропуск: «Prior to desoldering, locally remove _____ around capacitor C11.»", "blank_options": ["conformal coating", "inrush current", "pinout", "heat sink"], "blank_answer": "conformal coating", "decision_q": "На банке с влагозащитным лаком из раздела 9001 указан срок годности (shelf life), который истёк 3 дня назад, но лак выглядит жидким и чистым. Можно ли покрыть им плату?", "decision_options": ["Да, 3 дня просрочки на электронику не влияют", "Нет — расходники с истёкшим shelf life применять запрещено, их нужно передать в карантин/утиль", "Можно, если нанести более тонкий слой", "Можно, если добавить больше растворителя"], "decision_answer": 1, "decision_explain": "В авиационном производстве материалы с истёкшим сроком годности (expired shelf life) строго запрещены к применению, независимо от их внешнего вида."}, {"id": "cmm5", "section": "Section 5001 • Visual Inspection", "title": "Визуальный контроль платы под микроскопом", "badge": "5001", "text": [{"w": "Inspect", "t": "осмотрите"}, " the ", {"w": "CCA", "t": "собранная печатная плата"}, " under 10x magnification. Check all ", {"w": "through-hole", "t": "выводной монтаж"}, " and ", {"w": "SMD", "t": "поверхностный монтаж"}, " joints for ", {"w": "cold solder joints", "t": "холодная пайка (непропай)"}, ", cracks, or ", {"w": "solder bridges", "t": "перемычка («сопля») припоя"}, ". Verify there are no ", {"w": "lifted pads", "t": "отслоившиеся контактные площадки"}, ", burnt ", {"w": "traces", "t": "дорожки на плате"}, ", or ", {"w": "delamination", "t": "расслоение текстолита"}, ". Inspect connector pins and check interior for ", {"w": "FOD", "t": "посторонние предметы"}, "."], "blank_prompt": "Заполните пропуск: «Check all pins of microcircuit U4 for accidental _____ between adjacent leads.»", "blank_options": ["solder bridges", "service bulletins", "alternate parts", "voltage drops"], "blank_answer": "solder bridges", "decision_q": "Под микроскопом вы обнаружили кольцевую трещину на ножке тяжёлого дросселя L2 и маленький свободный шарик припоя возле разъёма J1. Как классифицировать эти находки?", "decision_options": ["Обе находки не критичны, если блок прошёл входной тест", "Трещина пайки — причина потенциального intermittent fault (нужен rework), а шарик припоя — опасный FOD", "Шарик припоя можно оставить под слоем лака", "Плата сразу списывается в BER"], "decision_answer": 1, "decision_explain": "Кольцевая трещина пайки часто вызывает плавающие отказы (intermittent fault) от вибрации, а свободный шарик припоя — это FOD, способный замкнуть контакты в полёте."}, {"id": "cmm6", "section": "Section 6001 & 7001 • Repair & Assembly", "title": "Замена силового транзистора и сборка", "badge": "6001", "text": ["Remove defective transistor Q2 using ", {"w": "solder wick", "t": "оплётка для удаления припоя"}, " to clean pads. Install new Q2 per ", {"w": "IPL", "t": "каталог деталей"}, " (or approved ", {"w": "alternate part", "t": "одобренный аналог"}, "). Verify proper ", {"w": "polarity", "t": "полярность / ориентация"}, " and concave ", {"w": "solder fillet", "t": "галтель припоя"}, ". Apply thermal compound between Q2 and ", {"w": "heat sink", "t": "радиатор"}, ", then ", {"w": "torque", "t": "затяните с заданным моментом"}, " mounting screw to 0.5 N·m. Route ", {"w": "harness", "t": "жгут проводов"}, " clear of sharp edges."], "blank_prompt": "Заполните пропуск: «Apply thermal compound between Q2 and the _____, then torque screw to 0.5 N·m.»", "blank_options": ["heat sink", "open circuit", "quarantine", "receptacle"], "blank_answer": "heat sink", "decision_q": "На складе нет транзистора с точным P/N из IPL, но у коллеги в ящике есть транзистор с похожими характеристиками по даташиту. Ваши действия?", "decision_options": ["Поставить транзистор коллеги, если он подходит по току и напряжению", "Проверить в IPL наличие одобренного alternate/superseding P/N; деталь без прослеживаемости и одобрения не ставить", "Поставить транзистор коллеги и не записывать его номер в карту", "Поставить транзистор без термопасты для теста"], "decision_answer": 1, "decision_explain": "В авиации устанавливают только точный P/N из IPL или официально указанный там же аналог (alternate / supersedes) со складскими документами прослеживаемости."}, {"id": "cmm7", "section": "Section 1001 • Final ATP & Sign-off", "title": "Выходные испытания и выпуск блока", "badge": "ATP", "text": ["After any ", {"w": "rework", "t": "ремонт / перепайка"}, ", perform the complete ", {"w": "ATP", "t": "приёмо-сдаточные испытания"}, " to confirm all parameters are ", {"w": "within limits", "t": "в пределах допуска"}, ". Download and clear stored ", {"w": "BITE", "t": "встроенная самодиагностика"}, " fault memory. Verify all test equipment is ", {"w": "calibrated", "t": "поверено"}, " (within ", {"w": "due date", "t": "срок следующей поверки"}, "). Obtain QC inspector ", {"w": "sign-off", "t": "подпись / клеймо контроля"}, " before attaching the ", {"w": "serviceable", "t": "исправен / годен"}, " tag."], "blank_prompt": "Заполните пропуск: «After any rework, perform the complete _____ to confirm all parameters are within limits.»", "blank_options": ["ATP", "BER", "FOD", "ESD"], "blank_answer": "ATP", "decision_q": "Вы заменили один входной резистор R1 и проверили, что его цепь заработала. Нужно ли прогонять всю программу выходного теста (ATP) целиком?", "decision_options": ["Нет, достаточно проверить только отремонтированный каскад", "Да — после любого ремонта обязателен полный ATP, проверка BITE и независимый контроль (QC sign-off)", "Только если об этом попросит заказчик", "Полный ATP нужен только при замене микросхемы"], "decision_answer": 1, "decision_explain": "Полный ATP гарантирует, что скрытые последствия отказа или процесс пайки не нарушили работу соседних узлов блока."}];
+
+const CATEGORIES = [
+  { id: "all", label: "Все (73)" },
+  { id: "procedures", label: "Команды CMM" },
+  { id: "testing", label: "Тесты и КЗ" },
+  { id: "pcb", label: "Платы и пайка" },
+  { id: "qa", label: "ОТК и детали" },
+  { id: "abbr", label: "Аббревиатуры" }
+];
+
+const CAT_LABELS = {
+  procedures: "Команды CMM",
+  testing: "Тесты и неисправности",
+  pcb: "Платы и пайка",
+  qa: "ОТК и детали",
+  abbr: "Аббревиатуры"
+};
+
+// Storage
+const STORE_KEY = "cmm_trainer_v2";
+let state = { learned: [], cmmDone: [] };
+try {
+  const raw = localStorage.getItem(STORE_KEY);
+  if (raw) {
+    const parsed = JSON.parse(raw);
+    if (Array.isArray(parsed.learned)) state.learned = parsed.learned;
+    if (Array.isArray(parsed.cmmDone)) state.cmmDone = parsed.cmmDone;
+  }
+} catch (e) {}
+
+function saveState() {
+  try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch (e) {}
+  updateGlobalProgress();
+}
+
+function updateGlobalProgress() {
+  document.getElementById("globalProgress").textContent = `${state.learned.length} / ${TERMS.length}`;
+}
+
+// Speech synthesis
+function speak(text) {
+  if (!("speechSynthesis" in window)) return;
+  try {
+    window.speechSynthesis.cancel();
+    const u = new SpeechSynthesisUtterance(text);
+    u.lang = "en-US";
+    u.rate = 0.92;
+    window.speechSynthesis.speak(u);
+  } catch (e) {}
+}
+
+// Navigation
+document.querySelectorAll(".nav-btn").forEach(btn => {
+  btn.addEventListener("click", () => {
+    const v = btn.dataset.view;
+    document.querySelectorAll(".nav-btn").forEach(b => b.classList.toggle("active", b === btn));
+    document.querySelectorAll(".view").forEach(s => s.classList.toggle("active", s.id === "view-" + v));
+    window.scrollTo({ top: 0, behavior: "instant" });
+    if (v === "dict") renderDict();
+  });
+});
+
+// ================= FLASHCARDS =================
+let currentCat = "all";
+let onlyUnlearned = false;
+let deck = [...TERMS];
+let cardIdx = 0;
+
+function renderCatChips() {
+  const box = document.getElementById("cardCats");
+  box.innerHTML = "";
+  CATEGORIES.forEach(c => {
+    const b = document.createElement("button");
+    b.className = "chip" + (c.id === currentCat ? " active" : "");
+    b.textContent = c.label;
+    b.onclick = () => {
+      currentCat = c.id;
+      rebuildDeck();
+      renderCatChips();
+    };
+    box.appendChild(b);
+  });
+}
+
+function rebuildDeck(shuffle = false) {
+  deck = TERMS.filter(t => {
+    if (currentCat !== "all" && t.cat !== currentCat) return false;
+    if (onlyUnlearned && state.learned.includes(t.id)) return false;
+    return true;
+  });
+  if (shuffle) {
+    for (let i = deck.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [deck[i], deck[j]] = [deck[j], deck[i]];
+    }
+  }
+  cardIdx = 0;
+  renderCard();
+}
+
+function renderCard() {
+  const area = document.getElementById("cardArea");
+  const empty = document.getElementById("cardEmpty");
+  const counter = document.getElementById("cardCounter");
+  const fc = document.getElementById("flashcard");
+  fc.classList.remove("flipped");
+
+  if (deck.length === 0) {
+    area.style.display = "none";
+    empty.style.display = "block";
+    counter.textContent = "0 / 0";
+    return;
+  }
+
+  area.style.display = "block";
+  empty.style.display = "none";
+  if (cardIdx >= deck.length) cardIdx = 0;
+  if (cardIdx < 0) cardIdx = deck.length - 1;
+
+  const t = deck[cardIdx];
+  counter.textContent = `${cardIdx + 1} / ${deck.length}`;
+  document.getElementById("cardCatTag").textContent = CAT_LABELS[t.cat];
+  document.getElementById("cardCatTagBack").textContent = CAT_LABELS[t.cat];
+  document.getElementById("cardEn").textContent = t.en;
+  document.getElementById("cardRu").textContent = t.ru;
+  document.getElementById("cardEx").textContent = t.ex;
+  const isL = state.learned.includes(t.id);
+  document.getElementById("cardLearnedTag").style.visibility = isL ? "visible" : "hidden";
+}
+
+document.getElementById("flashcard").addEventListener("click", (e) => {
+  if (e.target.closest(".speak-btn")) return;
+  document.getElementById("flashcard").classList.toggle("flipped");
+});
+
+document.getElementById("speakFront").addEventListener("click", (e) => {
+  e.stopPropagation();
+  if (deck[cardIdx]) speak(deck[cardIdx].en);
+});
+
+document.getElementById("speakBack").addEventListener("click", (e) => {
+  e.stopPropagation();
+  if (deck[cardIdx]) speak(deck[cardIdx].ex);
+});
+
+document.getElementById("btnPrevCard").onclick = () => { cardIdx--; renderCard(); };
+document.getElementById("btnNextCard").onclick = () => { cardIdx++; renderCard(); };
+document.getElementById("btnShuffle").onclick = () => rebuildDeck(true);
+
+document.getElementById("btnMarkLearned").onclick = () => {
+  const t = deck[cardIdx];
+  if (!t) return;
+  if (!state.learned.includes(t.id)) {
+    state.learned.push(t.id);
+    saveState();
+  }
+  if (onlyUnlearned) {
+    deck.splice(cardIdx, 1);
+  } else {
+    cardIdx++;
+  }
+  renderCard();
+};
+
+document.getElementById("btnNeedStudy").onclick = () => {
+  const t = deck[cardIdx];
+  if (!t) return;
+  state.learned = state.learned.filter(id => id !== t.id);
+  saveState();
+  cardIdx++;
+  renderCard();
+};
+
+document.getElementById("onlyUnlearned").addEventListener("change", (e) => {
+  onlyUnlearned = e.target.checked;
+  rebuildDeck();
+});
+
+document.getElementById("btnResetFilter").onclick = () => {
+  onlyUnlearned = false;
+  document.getElementById("onlyUnlearned").checked = false;
+  rebuildDeck();
+};
+
+// ================= QUIZ =================
+let quizMode = "en2ru";
+let quizItems = [];
+let quizPos = 0;
+let quizCorrect = 0;
+let quizMistakes = [];
+
+document.querySelectorAll("#quizModeChips .chip").forEach(ch => {
+  ch.onclick = () => {
+    quizMode = ch.dataset.mode;
+    document.querySelectorAll("#quizModeChips .chip").forEach(c => c.classList.toggle("active", c === ch));
+    startQuiz();
+  };
+});
+
+function startQuiz(customPool = null) {
+  const pool = customPool && customPool.length ? [...customPool] : [...TERMS];
+  for (let i = pool.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [pool[i], pool[j]] = [pool[j], pool[i]];
+  }
+  quizItems = pool.slice(0, Math.min(10, pool.length));
+  quizPos = 0;
+  quizCorrect = 0;
+  quizMistakes = [];
+  document.getElementById("quizBox").style.display = "block";
+  document.getElementById("quizResult").style.display = "none";
+  renderQuizQuestion();
+}
+
+function renderQuizQuestion() {
+  const item = quizItems[quizPos];
+  const dir = quizMode === "mix" ? (Math.random() < 0.5 ? "en2ru" : "ru2en") : quizMode;
+  document.getElementById("quizStep").textContent = `Вопрос ${quizPos + 1} из ${quizItems.length}`;
+  document.getElementById("quizScore").textContent = `Верно: ${quizCorrect}`;
+  document.getElementById("quizQuestion").textContent = dir === "en2ru" ? item.en : item.ru;
+
+  const distractors = TERMS.filter(t => t.id !== item.id)
+    .sort(() => Math.random() - 0.5)
+    .slice(0, 3);
+  const options = [item, ...distractors].sort(() => Math.random() - 0.5);
+
+  const optBox = document.getElementById("quizOptions");
+  optBox.innerHTML = "";
+  const fb = document.getElementById("quizFeedback");
+  fb.style.display = "none";
+  const nextBtn = document.getElementById("btnQuizNext");
+  nextBtn.style.display = "none";
+
+  options.forEach(opt => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    btn.type = "button";
+    btn.textContent = dir === "en2ru" ? opt.ru : opt.en;
+    btn.onclick = () => {
+      const allBtns = optBox.querySelectorAll(".opt-btn");
+      allBtns.forEach(b => b.disabled = true);
+      if (opt.id === item.id) {
+        btn.classList.add("correct");
+        quizCorrect++;
+        fb.innerHTML = `<strong style="color:var(--green);">✓ Верно!</strong><br><span style="color:var(--muted);">${item.ex}</span>`;
+      } else {
+        btn.classList.add("wrong");
+        quizMistakes.push(item);
+        allBtns.forEach(b => {
+          if (b.textContent === (dir === "en2ru" ? item.ru : item.en)) b.classList.add("correct");
+        });
+        fb.innerHTML = `<strong style="color:var(--red);">✕ Ошибка.</strong> Правильно: <b>${item.en}</b> — ${item.ru}<br><span style="color:var(--muted);">${item.ex}</span>`;
+      }
+      document.getElementById("quizScore").textContent = `Верно: ${quizCorrect}`;
+      fb.style.display = "block";
+      nextBtn.style.display = "block";
+      nextBtn.textContent = quizPos + 1 < quizItems.length ? "Следующий вопрос →" : "Показать результат";
+    };
+    optBox.appendChild(btn);
+  });
+}
+
+document.getElementById("btnQuizNext").onclick = () => {
+  quizPos++;
+  if (quizPos < quizItems.length) {
+    renderQuizQuestion();
+  } else {
+    document.getElementById("quizBox").style.display = "none";
+    document.getElementById("quizResult").style.display = "block";
+    const pct = Math.round((quizCorrect / quizItems.length) * 100);
+    document.getElementById("quizResultTitle").textContent = `Результат: ${quizCorrect} из ${quizItems.length} (${pct}%)`;
+    document.getElementById("quizResultSub").textContent = pct >= 80
+      ? "Отличный результат! Можно переходить к практике текстов CMM."
+      : "Хорошая разминка. Разберите ошибки ниже и повторите раунд.";
+    const mBox = document.getElementById("quizMistakes");
+    mBox.innerHTML = "";
+    const retryBtn = document.getElementById("btnQuizRetryMistakes");
+    if (quizMistakes.length > 0) {
+      retryBtn.style.display = "block";
+      quizMistakes.forEach(m => {
+        const div = document.createElement("div");
+        div.className = "dict-item";
+        div.innerHTML = `<div><div class="dict-en">${m.en}</div><div class="dict-ru">${m.ru}</div></div>`;
+        mBox.appendChild(div);
+      });
+    } else {
+      retryBtn.style.display = "none";
+    }
+  }
+};
+
+document.getElementById("btnQuizRestart").onclick = () => startQuiz();
+document.getElementById("btnQuizRetryMistakes").onclick = () => startQuiz(quizMistakes);
+
+// ================= CMM PRACTICE =================
+let cmmIdx = 0;
+let cmmBlankOk = false;
+let cmmDecOk = false;
+
+function renderCmmTabs() {
+  const box = document.getElementById("cmmTabs");
+  box.innerHTML = "";
+  CMM_CASES.forEach((c, i) => {
+    const done = state.cmmDone.includes(c.id);
+    const b = document.createElement("button");
+    b.className = "chip" + (i === cmmIdx ? " active" : "");
+    b.textContent = (done ? "✓ " : "") + `Кейс ${i + 1} (${c.badge})`;
+    b.onclick = () => {
+      cmmIdx = i;
+      renderCmmCase();
+      renderCmmTabs();
+    };
+    box.appendChild(b);
+  });
+}
+
+function markCmmCompleteIfReady() {
+  const c = CMM_CASES[cmmIdx];
+  if (cmmBlankOk && cmmDecOk && !state.cmmDone.includes(c.id)) {
+    state.cmmDone.push(c.id);
+    saveState();
+    document.getElementById("cmmDoneBadge").style.display = "inline-block";
+    renderCmmTabs();
+  }
+}
+
+function renderCmmCase() {
+  const c = CMM_CASES[cmmIdx];
+  cmmBlankOk = false;
+  cmmDecOk = false;
+
+  document.getElementById("cmmSectionTag").textContent = c.section;
+  document.getElementById("cmmTitle").textContent = c.title;
+  document.getElementById("cmmDoneBadge").style.display = state.cmmDone.includes(c.id) ? "inline-block" : "none";
+
+  const docBox = document.getElementById("cmmDoc");
+  docBox.innerHTML = "";
+  const tipBox = document.getElementById("cmmTooltip");
+  tipBox.innerHTML = "<span>👆 Нажмите на любое голубое слово в тексте CMM</span>";
+
+  c.text.forEach(part => {
+    if (typeof part === "string") {
+      docBox.appendChild(document.createTextNode(part));
+    } else {
+      const span = document.createElement("span");
+      span.className = "cmm-word";
+      span.textContent = part.w;
+      span.onclick = () => {
+        docBox.querySelectorAll(".cmm-word").forEach(el => el.classList.remove("active"));
+        span.classList.add("active");
+        tipBox.innerHTML = `<span><strong style="color:var(--accent);">${part.w}</strong> — ${part.t}</span>
+          <button class="speak-btn" type="button" style="padding:4px 9px;font-size:12px;">🔊</button>`;
+        tipBox.querySelector("button").onclick = () => speak(part.w);
+      };
+      docBox.appendChild(span);
+    }
+  });
+
+  // Blank exercise
+  document.getElementById("cmmBlankPrompt").textContent = c.blank_prompt;
+  const bOpts = document.getElementById("cmmBlankOpts");
+  const bFb = document.getElementById("cmmBlankFb");
+  bOpts.innerHTML = "";
+  bFb.style.display = "none";
+
+  c.blank_options.forEach(opt => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    btn.type = "button";
+    btn.style.textAlign = "center";
+    btn.textContent = opt;
+    btn.onclick = () => {
+      if (opt === c.blank_answer) {
+        bOpts.querySelectorAll(".opt-btn").forEach(b => b.disabled = true);
+        btn.classList.add("correct");
+        bFb.innerHTML = `<strong style="color:var(--green);">✓ Верно!</strong> Термин <b>${opt}</b> точно подходит по смыслу процедуры.`;
+        bFb.style.display = "block";
+        cmmBlankOk = true;
+        markCmmCompleteIfReady();
+      } else {
+        btn.classList.add("wrong");
+        btn.disabled = true;
+        bFb.innerHTML = `<strong style="color:var(--amber);">Попробуйте ещё раз:</strong> перечитайте подсвеченные слова в тексте выше.`;
+        bFb.style.display = "block";
+      }
+    };
+    bOpts.appendChild(btn);
+  });
+
+  // Decision exercise
+  document.getElementById("cmmDecQ").textContent = c.decision_q;
+  const dOpts = document.getElementById("cmmDecOpts");
+  const dFb = document.getElementById("cmmDecFb");
+  dOpts.innerHTML = "";
+  dFb.style.display = "none";
+
+  c.decision_options.forEach((opt, idx) => {
+    const btn = document.createElement("button");
+    btn.className = "opt-btn";
+    btn.type = "button";
+    btn.textContent = opt;
+    btn.onclick = () => {
+      const all = dOpts.querySelectorAll(".opt-btn");
+      all.forEach(b => b.disabled = true);
+      if (idx === c.decision_answer) {
+        btn.classList.add("correct");
+        dFb.innerHTML = `<strong style="color:var(--green);">✓ Профессиональное решение!</strong><br>${c.decision_explain}`;
+        cmmDecOk = true;
+        markCmmCompleteIfReady();
+      } else {
+        btn.classList.add("wrong");
+        all[c.decision_answer].classList.add("correct");
+        dFb.innerHTML = `<strong style="color:var(--red);">✕ Опасный или неверный шаг.</strong><br>${c.decision_explain}`;
+      }
+      dFb.style.display = "block";
+    };
+    dOpts.appendChild(btn);
+  });
+}
+
+// ================= DICTIONARY =================
+function renderDict() {
+  const q = document.getElementById("dictSearch").value.trim().toLowerCase();
+  const list = document.getElementById("dictList");
+  list.innerHTML = "";
+
+  const filtered = TERMS.filter(t =>
+    !q ||
+    t.en.toLowerCase().includes(q) ||
+    t.ru.toLowerCase().includes(q) ||
+    t.ex.toLowerCase().includes(q)
+  );
+
+  if (filtered.length === 0) {
+    list.innerHTML = `<div class="empty-state">Ничего не найдено по запросу «${q}»</div>`;
+    return;
+  }
+
+  filtered.forEach(t => {
+    const learned = state.learned.includes(t.id);
+    const el = document.createElement("div");
+    el.className = "dict-item";
+    el.innerHTML = `
+      <div>
+        <div class="dict-en">${t.en} ${learned ? '<span style="color:var(--green);font-size:12px;">✓</span>' : ''}</div>
+        <div class="dict-ru">${t.ru}</div>
+        <div class="dict-ex">${t.ex}</div>
+      </div>
+      <button class="speak-btn" type="button" style="flex-shrink:0;">🔊</button>
+    `;
+    el.querySelector("button").onclick = () => speak(t.en);
+    list.appendChild(el);
+  });
+}
+
+document.getElementById("dictSearch").addEventListener("input", renderDict);
+
+document.getElementById("btnResetProgress").onclick = () => {
+  if (confirm("Сбросить весь прогресс по карточкам и кейсам CMM?")) {
+    state = { learned: [], cmmDone: [] };
+    saveState();
+    rebuildDeck();
+    renderCmmTabs();
+    renderCmmCase();
+    renderDict();
+  }
+};
+
+// Init
+updateGlobalProgress();
+renderCatChips();
+rebuildDeck();
+startQuiz();
+renderCmmTabs();
+renderCmmCase();
+</script>
+</body>
+</html>
